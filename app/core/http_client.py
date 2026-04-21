@@ -1,7 +1,6 @@
 import httpx
 
 client: httpx.AsyncClient | None = None
-
 async def get_client() -> httpx.AsyncClient:
     global client
     if client is None:
